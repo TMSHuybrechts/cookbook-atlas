@@ -1,21 +1,45 @@
 {
   "source": "openai/openai-cookbook registry.yaml",
   "sourceUrl": "https://raw.githubusercontent.com/openai/openai-cookbook/main/registry.yaml",
-  "generatedAt": "2026-12-07T17:08:58.071Z",
-  "total": 325,
-  "active": 121,
+  "generatedAt": "2026-12-08T16:49:18.914Z",
+  "total": 326,
+  "active": 122,
   "archived": 204,
   "categoryCounts": {
     "Agents": 59,
     "Realtime": 11,
     "RAG & Search": 117,
-    "Vision & Images": 28,
+    "Vision & Images": 29,
     "Audio": 23,
     "Evals": 52,
     "Fine-tuning": 20,
-    "Responses API": 237
+    "Responses API": 238
   },
   "examples": [
+    {
+      "title": "Catch product and campaign mistakes with the Decisions API",
+      "description": "Implement notebook-only listing and campaign reviews with catalog JSON, approved reference images, and named Decisions API checks.",
+      "path": "examples/decisions/product_content_review/product_content_review.ipynb",
+      "slug": "decisions_product_content_review",
+      "date": "2026-11-18",
+      "archived": false,
+      "authors": [
+        "neusebius-oai"
+      ],
+      "tags": [
+        "vision"
+      ],
+      "categories": [
+        "Vision & Images",
+        "Responses API"
+      ],
+      "primaryCategory": "Vision & Images",
+      "difficulty": "Intermediate",
+      "languages": [
+        "Python"
+      ],
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/decisions/product_content_review/product_content_review.ipynb"
+    },
     {
       "title": "Build a voice agent that follows an SOP",
       "description": "Turn a written SOP into prompts, tools, and application checks that keep a voice agent on the right procedure when a caller changes their request or corrects an answer.",
