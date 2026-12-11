@@ -1,21 +1,80 @@
 {
   "source": "openai/openai-cookbook registry.yaml",
   "sourceUrl": "https://raw.githubusercontent.com/openai/openai-cookbook/main/registry.yaml",
-  "generatedAt": "2026-12-10T20:57:25.789Z",
-  "total": 326,
-  "active": 122,
+  "generatedAt": "2026-12-11T22:02:38.793Z",
+  "total": 328,
+  "active": 124,
   "archived": 204,
   "categoryCounts": {
-    "Agents": 59,
+    "Agents": 60,
     "Realtime": 11,
     "RAG & Search": 117,
     "Vision & Images": 29,
-    "Audio": 23,
-    "Evals": 52,
+    "Audio": 25,
+    "Evals": 54,
     "Fine-tuning": 20,
-    "Responses API": 238
+    "Responses API": 239
   },
   "examples": [
+    {
+      "title": "Audio Understanding Diarization Cookbook",
+      "description": "Replay unclear speech, compare voices, and check changes to speaker labels, timing, and words against an annotated meeting transcript.",
+      "path": "examples/audio/diarization/audio_understanding_diarization.ipynb",
+      "slug": "audio-understanding-diarization",
+      "date": "2026-12-11",
+      "archived": false,
+      "authors": [
+        "chandra-oai"
+      ],
+      "tags": [
+        "audio",
+        "transcription",
+        "diarization",
+        "agents",
+        "evals"
+      ],
+      "categories": [
+        "Agents",
+        "Audio",
+        "Evals"
+      ],
+      "primaryCategory": "Agents",
+      "difficulty": "Advanced",
+      "languages": [
+        "Python"
+      ],
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/diarization/audio_understanding_diarization.ipynb"
+    },
+    {
+      "title": "Evaluating & Tuning GPT-Live Conversations with Audio Understanding",
+      "description": "Automate listening checks, use audio evidence to revise voice and session prompts, and compare recordings across languages and longer conversations.",
+      "path": "examples/audio/audio_understanding_voice_tuning.md",
+      "slug": "audio-understanding-voice-tuning",
+      "date": "2026-12-11",
+      "archived": false,
+      "authors": [
+        "marlene-oai",
+        "duixo",
+        "anchit-oai"
+      ],
+      "tags": [
+        "audio",
+        "speech",
+        "evals",
+        "prompt-optimization"
+      ],
+      "categories": [
+        "Audio",
+        "Evals",
+        "Responses API"
+      ],
+      "primaryCategory": "Audio",
+      "difficulty": "Advanced",
+      "languages": [
+        "Guide"
+      ],
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/audio_understanding_voice_tuning.md"
+    },
     {
       "title": "Catch product and campaign mistakes with the Decisions API",
       "description": "Implement notebook-only listing and campaign reviews with catalog JSON, approved reference images, and named Decisions API checks.",
