@@ -1,19 +1,19 @@
 {
   "source": "openai/openai-cookbook registry.yaml",
   "sourceUrl": "https://raw.githubusercontent.com/openai/openai-cookbook/main/registry.yaml",
-  "generatedAt": "2026-12-11T22:02:38.793Z",
-  "total": 328,
-  "active": 124,
+  "generatedAt": "2026-12-12T20:49:43.912Z",
+  "total": 329,
+  "active": 125,
   "archived": 204,
   "categoryCounts": {
     "Agents": 60,
     "Realtime": 11,
     "RAG & Search": 117,
     "Vision & Images": 29,
-    "Audio": 25,
-    "Evals": 54,
+    "Audio": 26,
+    "Evals": 55,
     "Fine-tuning": 20,
-    "Responses API": 239
+    "Responses API": 240
   },
   "examples": [
     {
@@ -46,10 +46,10 @@
       "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/diarization/audio_understanding_diarization.ipynb"
     },
     {
-      "title": "Evaluating & Tuning GPT-Live Conversations with Audio Understanding",
+      "title": "Guide on Evaluating & Tuning GPT-Live Conversations with Audio Understanding",
       "description": "Automate listening checks, use audio evidence to revise voice and session prompts, and compare recordings across languages and longer conversations.",
-      "path": "examples/audio/audio_understanding_voice_tuning.md",
-      "slug": "audio-understanding-voice-tuning",
+      "path": "examples/audio/audio_understanding_voice_tuning_guide.md",
+      "slug": "audio_understanding_voice_tuning_guide",
       "date": "2026-12-11",
       "archived": false,
       "authors": [
@@ -73,7 +73,37 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/audio_understanding_voice_tuning.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/audio_understanding_voice_tuning_guide.md"
+    },
+    {
+      "title": "Evaluating and tuning GPT-Live voices with Audio Understanding",
+      "description": "Use Python to replay recordings in Hindi, Spanish, and Arabic, inspect evaluation scores, and compare changes to GPT-Live voices and prompts.",
+      "path": "examples/audio/audio_understanding_voice_tuning.ipynb",
+      "slug": "audio-understanding-voice-tuning",
+      "date": "2026-12-11",
+      "archived": false,
+      "authors": [
+        "marlene-oai",
+        "duixo",
+        "anchit-oai"
+      ],
+      "tags": [
+        "audio",
+        "speech",
+        "evals",
+        "prompt-optimization"
+      ],
+      "categories": [
+        "Audio",
+        "Evals",
+        "Responses API"
+      ],
+      "primaryCategory": "Audio",
+      "difficulty": "Advanced",
+      "languages": [
+        "Python"
+      ],
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/audio_understanding_voice_tuning.ipynb"
     },
     {
       "title": "Catch product and campaign mistakes with the Decisions API",
