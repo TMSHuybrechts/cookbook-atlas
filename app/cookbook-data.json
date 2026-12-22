@@ -1,21 +1,72 @@
 {
   "source": "openai/openai-cookbook registry.yaml",
   "sourceUrl": "https://raw.githubusercontent.com/openai/openai-cookbook/main/registry.yaml",
-  "generatedAt": "2026-12-21T13:07:12.832Z",
-  "total": 329,
-  "active": 125,
+  "generatedAt": "2026-12-22T12:46:19.820Z",
+  "total": 331,
+  "active": 127,
   "archived": 204,
   "categoryCounts": {
-    "Agents": 60,
+    "Agents": 62,
     "Realtime": 11,
     "RAG & Search": 117,
     "Vision & Images": 29,
     "Audio": 26,
-    "Evals": 55,
+    "Evals": 56,
     "Fine-tuning": 20,
-    "Responses API": 240
+    "Responses API": 242
   },
   "examples": [
+    {
+      "title": "Replay an agent evaluation",
+      "description": "Inspect a saved Promptfoo report offline and distinguish a failed evaluation from an incomplete grade.",
+      "path": "examples/agents_sdk/agent_improvement/README.md",
+      "slug": "replay-an-agent-evaluation",
+      "date": "2026-12-18",
+      "archived": false,
+      "authors": [
+        "jbeckwith-oai"
+      ],
+      "tags": [
+        "agents-sdk",
+        "evals"
+      ],
+      "categories": [
+        "Agents",
+        "Evals",
+        "Responses API"
+      ],
+      "primaryCategory": "Agents",
+      "difficulty": "Advanced",
+      "languages": [
+        "Guide"
+      ],
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/agent_improvement/README.md"
+    },
+    {
+      "title": "Migrate from Claude Managed Agents to the OpenAI Agents API",
+      "description": "Move an order assistant from Claude Managed Agents to the OpenAI Agents API while reusing its lookup function, access checks, and JSON Schema.",
+      "path": "examples/agents_api/migrate-from-claude-managed-agents/README.md",
+      "slug": "migrate-from-claude-managed-agents",
+      "date": "2026-12-14",
+      "archived": false,
+      "authors": [
+        "ritik-OAI"
+      ],
+      "tags": [
+        "agents-api",
+        "functions"
+      ],
+      "categories": [
+        "Agents",
+        "Responses API"
+      ],
+      "primaryCategory": "Agents",
+      "difficulty": "Intermediate",
+      "languages": [
+        "Guide"
+      ],
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_api/migrate-from-claude-managed-agents/README.md"
+    },
     {
       "title": "Audio Understanding Diarization Cookbook",
       "description": "Replay unclear speech, compare voices, and check changes to speaker labels, timing, and words against an annotated meeting transcript.",
