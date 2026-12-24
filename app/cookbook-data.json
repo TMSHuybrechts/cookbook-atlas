@@ -1,7 +1,7 @@
 {
   "source": "openai/openai-cookbook registry.yaml",
   "sourceUrl": "https://raw.githubusercontent.com/openai/openai-cookbook/main/registry.yaml",
-  "generatedAt": "2026-12-23T12:24:39.040Z",
+  "generatedAt": "2026-12-24T12:34:01.396Z",
   "total": 67,
   "active": 67,
   "archived": 0,
@@ -11,15 +11,40 @@
     "RAG & Search": 6,
     "Vision & Images": 8,
     "Audio": 10,
-    "Evals": 22,
+    "Evals": 23,
     "Fine-tuning": 4,
-    "Responses API": 51
+    "Responses API": 54
   },
   "examples": [
     {
+      "title": "Give a support ticket a model-token budget",
+      "description": "Run a Python example that drafts one reply, checks the estimated cost, and blocks a second draft that would exceed the ticket budget.",
+      "path": "examples/responses/run_budget/README.md",
+      "slug": "responses-support-ticket-budget",
+      "date": "2026-12-24",
+      "archived": false,
+      "authors": [
+        "jbeckwith-oai"
+      ],
+      "tags": [
+        "responses",
+        "cost-management"
+      ],
+      "categories": [
+        "Responses API"
+      ],
+      "primaryCategory": "Responses API",
+      "difficulty": "Intermediate",
+      "languages": [
+        "Python",
+        "Guide"
+      ],
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/responses/run_budget/README.md"
+    },
+    {
       "title": "Building Guardrails for GPT-Live Voice Agents",
       "description": "Compare prompting with input and output guardrails for a GPT-Live cooking assistant, including safety checks, audio buffering, and audio quality checks.",
-      "path": "examples/gpt_live_guardrails/gpt_live_guardrails.ipynb",
+      "path": "examples/gpt_live_guardrails/gpt_live_guardrails.md",
       "slug": "gpt-live-guardrails",
       "date": "2026-12-18",
       "archived": false,
@@ -39,9 +64,9 @@
       "primaryCategory": "Agents",
       "difficulty": "Intermediate",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/gpt_live_guardrails/gpt_live_guardrails.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/gpt_live_guardrails/gpt_live_guardrails.md"
     },
     {
       "title": "Replay an agent evaluation",
@@ -95,9 +120,9 @@
       "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_api/migrate-from-claude-managed-agents/README.md"
     },
     {
-      "title": "Audio Understanding Diarization Cookbook",
+      "title": "Review speaker labels and timing with audio understanding",
       "description": "Replay unclear speech, compare voices, and check changes to speaker labels, timing, and words against an annotated meeting transcript.",
-      "path": "examples/audio/diarization/audio_understanding_diarization.ipynb",
+      "path": "examples/audio/diarization/audio_understanding_diarization.md",
       "slug": "audio-understanding-diarization",
       "date": "2026-12-11",
       "archived": false,
@@ -119,9 +144,9 @@
       "primaryCategory": "Agents",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/diarization/audio_understanding_diarization.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/diarization/audio_understanding_diarization.md"
     },
     {
       "title": "Guide on Evaluating & Tuning GPT-Live Conversations with Audio Understanding",
@@ -156,7 +181,7 @@
     {
       "title": "Evaluating and tuning GPT-Live voices with Audio Understanding",
       "description": "Use Python to replay recordings in Hindi, Spanish, and Arabic, inspect evaluation scores, and compare changes to GPT-Live voices and prompts.",
-      "path": "examples/audio/audio_understanding_voice_tuning.ipynb",
+      "path": "examples/audio/audio_understanding_voice_tuning.md",
       "slug": "audio-understanding-voice-tuning",
       "date": "2026-12-11",
       "archived": false,
@@ -179,14 +204,15 @@
       "primaryCategory": "Audio",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Python",
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/audio_understanding_voice_tuning.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/audio_understanding_voice_tuning.md"
     },
     {
       "title": "Catch product and campaign mistakes with the Decisions API",
-      "description": "Implement notebook-only listing and campaign reviews with catalog JSON, approved reference images, and named Decisions API checks.",
-      "path": "examples/decisions/product_content_review/product_content_review.ipynb",
+      "description": "Check nine product and campaign images against catalog records and route mismatches and unclear evidence for human review.",
+      "path": "examples/decisions/product_content_review/product_content_review.md",
       "slug": "decisions_product_content_review",
       "date": "2026-11-18",
       "archived": false,
@@ -203,9 +229,9 @@
       "primaryCategory": "Vision & Images",
       "difficulty": "Intermediate",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/decisions/product_content_review/product_content_review.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/decisions/product_content_review/product_content_review.md"
     },
     {
       "title": "Build a voice agent that follows an SOP",
@@ -292,9 +318,9 @@
       "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_api/sandboxes/aws/README.md"
     },
     {
-      "title": "Harness-aware evaluation of plugins",
-      "description": "Evaluate an MCP-backed plugin through direct tool tests, a controlled model loop, and the Codex harness, then use shared test cases and traces to diagnose and improve its behavior.",
-      "path": "examples/partners/harness_aware_plugin_evals/harness_aware_plugin_evals.ipynb",
+      "title": "Evaluate one plugin across model harnesses",
+      "description": "Compare how a resolver, a standalone model loop and a Codex plugin handle five questions. Learn to detect incorrect fetches and test MCP server instructions.",
+      "path": "examples/partners/harness_aware_plugin_evals/harness_aware_plugin_evals.md",
       "slug": "harness-aware-plugin-evals",
       "date": "2026-09-23",
       "archived": false,
@@ -318,9 +344,9 @@
       "primaryCategory": "Evals",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/harness_aware_plugin_evals/harness_aware_plugin_evals.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/harness_aware_plugin_evals/harness_aware_plugin_evals.md"
     },
     {
       "title": "Release ChatGPT usage budgets hourly, daily, or weekly",
@@ -349,9 +375,9 @@
       "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/chatgpt/daily_usage_limits/README.md"
     },
     {
-      "title": "Optimizing Customer Support Agents for Cost and Quality",
-      "description": "Optimize agents on cost, latency and performance.",
-      "path": "examples/agent_optimization/optimizing_agents_for_cost_and_quality.ipynb",
+      "title": "Measure cost and quality on the same support tickets",
+      "description": "Measure how smaller tool results and model routing affect usage, latency, and the quality of ten support replies.",
+      "path": "examples/agent_optimization/optimizing_agents_for_cost_and_quality.md",
       "slug": "optimizing_agents_for_cost_and_quality",
       "date": "2026-09-14",
       "archived": false,
@@ -365,14 +391,15 @@
       ],
       "categories": [
         "Agents",
-        "Evals"
+        "Evals",
+        "Responses API"
       ],
       "primaryCategory": "Agents",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agent_optimization/optimizing_agents_for_cost_and_quality.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agent_optimization/optimizing_agents_for_cost_and_quality.md"
     },
     {
       "title": "Build an SRE agent for incident response",
@@ -547,9 +574,9 @@
       "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/chatgpt/sharepoint_site_access/sharepoint_site_access.md"
     },
     {
-      "title": "Generate Transparent Image Assets for Campaigns and Presentations",
-      "description": "Generate reusable transparent PNG assets for seasonal ecommerce campaigns and branded PowerPoint presentations.",
-      "path": "examples/multimodal/transparent-image-assets-for-campaigns-and-presentations.ipynb",
+      "title": "Generate and check transparent PNG assets",
+      "description": "Generate transparent PNGs with GPT-Image-2.6 Flare and check the same assets on light and dark backgrounds before using them in campaigns, slides, templates and merchandise.",
+      "path": "examples/multimodal/transparent-image-assets-for-campaigns-and-presentations.md",
       "slug": "transparent-image-assets-for-campaigns-and-presentations",
       "date": "2026-08-20",
       "archived": false,
@@ -566,14 +593,15 @@
         "codex"
       ],
       "categories": [
-        "Vision & Images"
+        "Vision & Images",
+        "Responses API"
       ],
       "primaryCategory": "Vision & Images",
       "difficulty": "Intermediate",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/transparent-image-assets-for-campaigns-and-presentations.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/transparent-image-assets-for-campaigns-and-presentations.md"
     },
     {
       "title": "Build a per-run spending controller with the Responses API",
@@ -664,9 +692,9 @@
       "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/policy_to_review_prior_authorization_agents_sdk_agentcore.ipynb"
     },
     {
-      "title": "Combining security scanners with the Agents SDK",
-      "description": "Use the OpenAI Agents SDK to route scanner findings to specialist agents, check source evidence, and prepare a Codex prompt for human review.",
-      "path": "examples/agents_sdk/security_scanners_with_agents_sdk.ipynb",
+      "title": "Review scanner findings with the OpenAI Agents SDK",
+      "description": "Group Bandit and Ruff alerts by Python call, compare two agent readings, and prepare a Codex prompt for human review.",
+      "path": "examples/agents_sdk/security_scanners_with_agents_sdk.md",
       "slug": "evidence-grounded-security-review-swarm",
       "date": "2026-08-05",
       "archived": false,
@@ -684,13 +712,14 @@
       "primaryCategory": "Agents",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Python",
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/security_scanners_with_agents_sdk.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/security_scanners_with_agents_sdk.md"
     },
     {
       "title": "Iterating Development Workflows with Codex",
-      "description": "Build and improve Codex development workflows using repository harnesses, phased implementation plans, approval gates, reusable skills, and evidence-backed retrospectives.",
+      "description": "Use Codex to correct a proposed project plan, check the file list with Python, and turn repeated mistakes into regression tests.",
       "path": "examples/codex/iterating-development-workflows-with-codex.md",
       "slug": "iterating-development-workflows-with-codex",
       "date": "2026-08-03",
@@ -711,14 +740,15 @@
       "primaryCategory": "Agents",
       "difficulty": "Intermediate",
       "languages": [
+        "Python",
         "Guide"
       ],
       "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/iterating-development-workflows-with-codex.md"
     },
     {
       "title": "Migrate from Whisper to GPT-Transcribe and GPT-Live-Transcribe",
-      "description": "Migrate existing Whisper integrations to GPT-Transcribe and GPT-Live-Transcribe with before-and-after examples for file, streaming, and Realtime transcription.",
-      "path": "examples/migrating_from_whisper_to_gpt_transcribe.ipynb",
+      "description": "Compare file uploads, streamed results, live captions and committed turns on the same recording using the OpenAI Python SDK.",
+      "path": "examples/migrating_from_whisper_to_gpt_transcribe.md",
       "slug": "migrating-from-whisper-to-gpt-transcribe",
       "date": "2026-07-28",
       "archived": false,
@@ -740,9 +770,10 @@
       "primaryCategory": "Realtime",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Python",
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/migrating_from_whisper_to_gpt_transcribe.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/migrating_from_whisper_to_gpt_transcribe.md"
     },
     {
       "title": "AML Analysis with the Agents SDK on Amazon Bedrock",
@@ -803,9 +834,9 @@
       "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/vector_databases/oracle_db/deep_research_openai_agents.ipynb"
     },
     {
-      "title": "Build a Speaker-Aware Meeting Intelligence Pipeline with Audio Diarization",
-      "description": "Build a production-style reference pipeline that turns recorded audio into speaker-labeled transcripts, summaries, decisions, risks, and follow-up actions.",
-      "path": "examples/audio/speaker_aware_meeting_intelligence/speaker_aware_meeting_intelligence.ipynb",
+      "title": "Trace meeting notes back to the speaker",
+      "description": "Build a meeting brief from a saved transcript and check each note against the speaker, timestamp, and words from the recording.",
+      "path": "examples/audio/speaker_aware_meeting_intelligence/speaker_aware_meeting_intelligence.md",
       "slug": "speaker-aware-meeting-intelligence",
       "date": "2026-06-18",
       "archived": false,
@@ -814,22 +845,22 @@
       ],
       "tags": [
         "audio",
-        "speech-to-text",
         "transcription",
         "diarization",
         "meetings",
-        "structured-outputs"
+        "structured-outputs",
+        "responses"
       ],
       "categories": [
         "Audio",
         "Responses API"
       ],
       "primaryCategory": "Audio",
-      "difficulty": "Advanced",
+      "difficulty": "Intermediate",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/speaker_aware_meeting_intelligence/speaker_aware_meeting_intelligence.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/speaker_aware_meeting_intelligence/speaker_aware_meeting_intelligence.md"
     },
     {
       "title": "Trigger a Workspace Agent from the API",
@@ -861,9 +892,9 @@
       "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/chatgpt/workspace_agents/workspace-agents-api-trigger.ipynb"
     },
     {
-      "title": "SchemaFlow: Agentic Database Change Impact Analysis, SQL Generation, and Eval Guardrails",
-      "description": "Build a staged SchemaFlow pipeline with the OpenAI Agents SDK for database change parsing, impact analysis, rollout planning, SQL generation, guardrails, artifacts, optional File Search grounding, and Promptfoo evals.",
-      "path": "examples/partners/schemaflow_design_guide/schemaflow_cookbook.ipynb",
+      "title": "Rehearse a database change with the OpenAI Agents SDK",
+      "description": "Use typed agent outputs and a retrieved specification to select a reviewed PostgreSQL script, test a backfill, and verify rollback.",
+      "path": "examples/partners/schemaflow_design_guide/schemaflow_cookbook.md",
       "slug": "schemaflow-design-guide",
       "date": "2026-06-05",
       "archived": false,
@@ -879,7 +910,6 @@
         "agents-sdk",
         "agents",
         "evals",
-        "tracing",
         "promptfoo",
         "RAG",
         "structured-outputs"
@@ -893,13 +923,13 @@
       "primaryCategory": "Agents",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/schemaflow_design_guide/schemaflow_cookbook.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/schemaflow_design_guide/schemaflow_cookbook.md"
     },
     {
-      "title": "Moving from OpenAI Evals to Promptfoo",
-      "description": "Manually recreate OpenAI Evals evaluations in Promptfoo, then run and validate them.",
+      "title": "Verify an OpenAI Evals migration to Promptfoo",
+      "description": "Replay saved answers in Promptfoo, check for missing cases, and compare a fresh run with the original grades.",
       "path": "examples/evaluation/moving-from-openai-evals-to-promptfoo.md",
       "slug": "moving-from-openai-evals-to-promptfoo",
       "date": "2026-06-03",
@@ -951,9 +981,9 @@
       "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/openai_models_with_amazon_bedrock.ipynb"
     },
     {
-      "title": "Macro Evals for Agentic Systems",
-      "description": "A cookbook showing how to evaluate multi-agent systems by clustering trace-level eval signals into recurring behavior patterns and drilling into high-impact patterns.",
-      "path": "examples/partners/macro_evals_for_agentic_systems/macro_evals_for_agentic_systems.ipynb",
+      "title": "Find recurring handoff patterns in agent traces",
+      "description": "Cluster handoffs from synthetic agent traces, rank groups by the number of failing orders, and compare a failure with a passing control.",
+      "path": "examples/partners/macro_evals_for_agentic_systems/macro_evals_for_agentic_systems.md",
       "slug": "macro-evals-for-agentic-systems",
       "date": "2026-05-19",
       "archived": false,
@@ -978,14 +1008,14 @@
       "primaryCategory": "Agents",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/macro_evals_for_agentic_systems/macro_evals_for_agentic_systems.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/macro_evals_for_agentic_systems/macro_evals_for_agentic_systems.md"
     },
     {
-      "title": "Build an Agent Improvement Loop with Traces, Evals, and Codex",
-      "description": "Build a trace-driven improvement loop that turns human and model feedback into Promptfoo evals, HALO-ranked harness changes, and a Codex handoff.",
-      "path": "examples/agents_sdk/agent_improvement_loop.ipynb",
+      "title": "Turn agent feedback into regression tests for Codex",
+      "description": "Compare two prompts on the same five cases, check the answers and citations with Promptfoo, and give Codex a list of regressions to investigate.",
+      "path": "examples/agents_sdk/agent_improvement_loop.md",
       "slug": "agent-improvement-loop",
       "date": "2026-05-12",
       "archived": false,
@@ -998,8 +1028,7 @@
         "evals",
         "promptfoo",
         "tracing",
-        "codex",
-        "halo"
+        "codex"
       ],
       "categories": [
         "Agents",
@@ -1009,14 +1038,14 @@
       "primaryCategory": "Agents",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/agent_improvement_loop.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/agent_improvement_loop.md"
     },
     {
-      "title": "Evaluating Grounded Spatial Reasoning with GPT-5.5",
-      "description": "Build a spec-first floorplan layout workflow with vision, structured outputs, and deterministic spatial evals.",
-      "path": "examples/multimodal/grounded_spatial_reasoning_layouts.ipynb",
+      "title": "Evaluate a floor plan with vision and Structured Outputs",
+      "description": "Read a floor plan, propose two desk placements, and check room dimensions, doorway clearance, and overlap.",
+      "path": "examples/multimodal/grounded_spatial_reasoning_layouts.md",
       "slug": "grounded-spatial-reasoning-layouts",
       "date": "2026-05-11",
       "archived": false,
@@ -1039,14 +1068,14 @@
       "primaryCategory": "Vision & Images",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/grounded_spatial_reasoning_layouts.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/grounded_spatial_reasoning_layouts.md"
     },
     {
       "title": "Build iterative repair loops with Codex",
-      "description": "A Codex cookbook showing how to use review, repair, and validation loops to improve technical documentation artifacts.",
-      "path": "examples/codex/Build_iterative_repair_loops_with_Codex.ipynb",
+      "description": "Use Codex to select reviewed fixes for three stale Python examples, check the results locally, and retry only the examples that still fail.",
+      "path": "examples/codex/Build_iterative_repair_loops_with_Codex.md",
       "slug": "build-iterative-repair-loops-with-codex",
       "date": "2026-05-11",
       "archived": false,
@@ -1065,14 +1094,15 @@
       "primaryCategory": "Agents",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Python",
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/Build_iterative_repair_loops_with_Codex.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/Build_iterative_repair_loops_with_Codex.md"
     },
     {
       "title": "Using Goals in Codex",
-      "description": "Use Goals in Codex to keep long-running work moving toward a persistent, evidence-checked outcome across turns.",
-      "path": "examples/codex/using_goals_in_codex.ipynb",
+      "description": "Set a measurable goal in Codex, verify a latency benchmark with Python, and use the results to steer the next turn.",
+      "path": "examples/codex/using_goals_in_codex.md",
       "slug": "using-goals-in-codex",
       "date": "2026-05-09",
       "archived": false,
@@ -1087,18 +1117,20 @@
         "planning"
       ],
       "categories": [
-        "Agents"
+        "Agents",
+        "Evals"
       ],
       "primaryCategory": "Agents",
-      "difficulty": "Intermediate",
+      "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Python",
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/using_goals_in_codex.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/using_goals_in_codex.md"
     },
     {
       "title": "Migrate from the Claude Agent SDK to the OpenAI Agents SDK",
-      "description": "Learn how to migrate Claude Agent SDK applications to the OpenAI Agents SDK, including tool mapping, guardrails, handoffs, approvals, and sandbox boundaries.",
+      "description": "Migrate a flight advisor's tools and policy checks, compare two known decisions, and pause a checked-bag request for human approval.",
       "path": "examples/agents_sdk/migrate-from-claude-agent-sdk/README.md",
       "slug": "migrate-from-claude-agent-sdk",
       "date": "2026-05-07",
@@ -1182,9 +1214,9 @@
       "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/deployment_manager/README.md"
     },
     {
-      "title": "Building Reliable Agents with Memory and Compaction",
-      "description": "Cookbook for building evidence review agent that uses compaction and memory from Agents SDK.",
-      "path": "examples/agents_sdk/building_reliable_agents_memory_compaction.ipynb",
+      "title": "Use memory and compaction to review evidence across agent runs",
+      "description": "Use a saved preference and an Agents SDK compaction checkpoint to draft a memo with verifiable citations across three batches of synthetic evidence.",
+      "path": "examples/agents_sdk/building_reliable_agents_memory_compaction.md",
       "slug": "building-reliable-agents-memory-compaction",
       "date": "2026-05-01",
       "archived": false,
@@ -1204,9 +1236,9 @@
       "primaryCategory": "Agents",
       "difficulty": "Intermediate",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/building_reliable_agents_memory_compaction.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/building_reliable_agents_memory_compaction.md"
     },
     {
       "title": "ChatGPT Enterprise Prompting Guide",
@@ -1288,8 +1320,8 @@
     },
     {
       "title": "Migrate a Legacy Codebase with Sandbox Agents",
-      "description": "Build a sandboxed code-migration agent that splits a modernization campaign into isolated tasks and returns validated patch bundles.",
-      "path": "examples/agents_sdk/sandboxed-code-migration/sandboxed_code_migration_agent.ipynb",
+      "description": "Migrate two Python services to the Responses API with the Agents SDK. Review the patches and check the reported test results.",
+      "path": "examples/agents_sdk/sandboxed-code-migration/sandboxed_code_migration_agent.md",
       "slug": "sandboxed-code-migration-agent",
       "date": "2026-04-07",
       "archived": false,
@@ -1305,19 +1337,21 @@
       ],
       "categories": [
         "Agents",
-        "Evals"
+        "Evals",
+        "Responses API"
       ],
       "primaryCategory": "Agents",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Python",
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/sandboxed-code-migration/sandboxed_code_migration_agent.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/sandboxed-code-migration/sandboxed_code_migration_agent.md"
     },
     {
-      "title": "Getting the Most out of GPT-5.4 for Vision and Document Understanding",
-      "description": "A practical guide to get the best performance on vision tasks with GPT-5.4.",
-      "path": "examples/multimodal/document_and_multimodal_understanding_tips.ipynb",
+      "title": "Read documents and check visual evidence with the Responses API",
+      "description": "Extract handwritten fields, read a chart, and verify a small region with a second image request.",
+      "path": "examples/multimodal/document_and_multimodal_understanding_tips.md",
       "slug": "vision-understanding",
       "date": "2026-03-06",
       "archived": false,
@@ -1329,7 +1363,7 @@
       "tags": [
         "images",
         "vision",
-        "gpt-5.4"
+        "responses"
       ],
       "categories": [
         "Vision & Images",
@@ -1338,14 +1372,14 @@
       "primaryCategory": "Vision & Images",
       "difficulty": "Intermediate",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/document_and_multimodal_understanding_tips.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/document_and_multimodal_understanding_tips.md"
     },
     {
       "title": "Codex Prompting Guide",
-      "description": "Open the official Cookbook guide for codex prompting guide.",
-      "path": "examples/gpt-5/codex_prompting_guide.ipynb",
+      "description": "Prompt a coding agent to edit a React component, compare two tools in the Responses API, and verify the result without running generated code.",
+      "path": "examples/gpt-5/codex_prompting_guide.md",
       "slug": "codex-prompting-guide",
       "date": "2026-02-25",
       "archived": false,
@@ -1359,19 +1393,21 @@
         "compaction"
       ],
       "categories": [
+        "Agents",
         "Responses API"
       ],
-      "primaryCategory": "Responses API",
+      "primaryCategory": "Agents",
       "difficulty": "Intermediate",
       "languages": [
-        "Python"
+        "JavaScript",
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/gpt-5/codex_prompting_guide.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/gpt-5/codex_prompting_guide.md"
     },
     {
-      "title": "Skills in OpenAI API",
-      "description": "Cookbook for building skills with the OpenAI API.",
-      "path": "examples/skills_in_api.ipynb",
+      "title": "Run a CSV analysis skill with hosted shell",
+      "description": "Package a Python script as a skill, mount a specific version, and check a CSV report and histogram.",
+      "path": "examples/skills_in_api.md",
       "slug": "skills-in-api",
       "date": "2026-02-10",
       "archived": false,
@@ -1388,14 +1424,15 @@
       "primaryCategory": "Responses API",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Python",
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/skills_in_api.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/skills_in_api.md"
     },
     {
       "title": "Image Evals for Image Generation and Editing Use Cases",
-      "description": "Cookbook to build image evals for image generation and editing use cases.",
-      "path": "examples/multimodal/image_evals.ipynb",
+      "description": "Grade generated images and edits with four Python examples that check layout, text and preservation of reference details.",
+      "path": "examples/multimodal/image_evals.md",
       "slug": "image-evals",
       "date": "2026-01-29",
       "archived": false,
@@ -1415,14 +1452,15 @@
       "primaryCategory": "Vision & Images",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Python",
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/image_evals.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/image_evals.md"
     },
     {
       "title": "Realtime Eval Guide",
       "description": "Open the official Cookbook guide for realtime eval guide.",
-      "path": "examples/Realtime_eval_guide.ipynb",
+      "path": "examples/Realtime_eval_guide.md",
       "slug": "realtime-eval-guide",
       "date": "2026-01-25",
       "archived": false,
@@ -1445,9 +1483,9 @@
       "primaryCategory": "Realtime",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/Realtime_eval_guide.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/Realtime_eval_guide.md"
     },
     {
       "title": "Build your own content fact checker with gpt-oss-120B, Cerebras, and Parallel",
@@ -1479,9 +1517,9 @@
       "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/build-your-own-fact-checker-cerebras.ipynb"
     },
     {
-      "title": "Context Engineering for Personalization - State Management with Long-Term Memory Notes",
-      "description": "Cookbook to build personalized agents with long-term memory state using the Agents SDK.",
-      "path": "examples/agents_sdk/context_personalization.ipynb",
+      "title": "Context engineering for personalization with a travel agent",
+      "description": "Use the Agents SDK to remember confirmed preferences across trips in one process, override them for one trip and clear the profile.",
+      "path": "examples/agents_sdk/context_personalization.md",
       "slug": "context-personalization",
       "date": "2026-01-05",
       "archived": false,
@@ -1497,14 +1535,14 @@
       "primaryCategory": "Agents",
       "difficulty": "Intermediate",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/context_personalization.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/context_personalization.md"
     },
     {
       "title": "Prompt Personalities",
-      "description": "Cookbook to shape agent personality via instruction prompts for tone and style.",
-      "path": "examples/gpt-5/prompt_personalities.ipynb",
+      "description": "Compare four styles of instructions on one Responses API question and check whether the facts stay consistent.",
+      "path": "examples/gpt-5/prompt_personalities.md",
       "slug": "prompt-personalities",
       "date": "2026-01-05",
       "archived": false,
@@ -1513,23 +1551,23 @@
         "kathylau-oai"
       ],
       "tags": [
-        "gpt-5",
+        "prompting",
+        "responses",
         "prompt-personalities"
       ],
       "categories": [
-        "Agents",
         "Responses API"
       ],
-      "primaryCategory": "Agents",
+      "primaryCategory": "Responses API",
       "difficulty": "Intermediate",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/gpt-5/prompt_personalities.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/gpt-5/prompt_personalities.md"
     },
     {
       "title": "Modernizing your Codebase with Codex",
-      "description": "Cookbook to modernize legacy codebases using the OpenAI Codex CLI.",
+      "description": "Find a rounding error with Codex, compare a new reporting job with a fixed reference, and plan a COBOL migration around parity tests.",
       "path": "examples/codex/code_modernization.md",
       "slug": "code-modernization",
       "date": "2025-11-19",
@@ -1544,7 +1582,7 @@
         "Responses API"
       ],
       "primaryCategory": "Responses API",
-      "difficulty": "Intermediate",
+      "difficulty": "Advanced",
       "languages": [
         "Guide"
       ],
@@ -1578,8 +1616,8 @@
     },
     {
       "title": "Context Engineering - Short-Term Memory Management with Sessions",
-      "description": "Open the official Cookbook guide for context engineering - short-term memory management with sessions.",
-      "path": "examples/agents_sdk/session_memory.ipynb",
+      "description": "Compare trimming and summarizing the same conversation with the Agents SDK and an in-memory SQLite session.",
+      "path": "examples/agents_sdk/session_memory.md",
       "slug": "session-memory",
       "date": "2025-09-09",
       "archived": false,
@@ -1595,9 +1633,9 @@
       "primaryCategory": "Agents",
       "difficulty": "Intermediate",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/session_memory.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/session_memory.md"
     },
     {
       "title": "Automating Code Quality and Security Fixes with Codex CLI on GitLab",
@@ -1648,33 +1686,6 @@
         "Guide"
       ],
       "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/verifying-implementations.md"
-    },
-    {
-      "title": "GPT-5 Prompt Migration and Improvement Using the New Optimizer",
-      "description": "Open the official Cookbook guide for gpt-5 prompt migration and improvement using the new optimizer.",
-      "path": "examples/gpt-5/prompt-optimization-cookbook.ipynb",
-      "slug": "prompt-optimization-cookbook",
-      "date": "2025-08-07",
-      "archived": false,
-      "authors": [
-        "rajpathak-openai",
-        "corwin"
-      ],
-      "tags": [
-        "gpt-5",
-        "responses",
-        "reasoning",
-        "prompt-optimization"
-      ],
-      "categories": [
-        "Responses API"
-      ],
-      "primaryCategory": "Responses API",
-      "difficulty": "Advanced",
-      "languages": [
-        "Python"
-      ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/gpt-5/prompt-optimization-cookbook.ipynb"
     },
     {
       "title": "Fine-tuning with gpt-oss and Hugging Face Transformers",
@@ -1810,9 +1821,9 @@
       "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/openai-harmony.md"
     },
     {
-      "title": "Temporal Agents with Knowledge Graphs",
-      "description": "Open the official Cookbook guide for temporal agents with knowledge graphs.",
-      "path": "examples/partners/temporal_agents_with_knowledge_graphs/temporal_agents.ipynb",
+      "title": "Answer questions with a time-aware knowledge graph",
+      "description": "Build a small graph from earnings call excerpts, follow two relationships and verify which reports were available on each date.",
+      "path": "examples/partners/temporal_agents_with_knowledge_graphs/temporal_agents.md",
       "slug": "temporal-agents",
       "date": "2025-07-22",
       "archived": false,
@@ -1838,14 +1849,14 @@
       "primaryCategory": "Agents",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/temporal_agents_with_knowledge_graphs/temporal_agents.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/temporal_agents_with_knowledge_graphs/temporal_agents.md"
     },
     {
-      "title": "How to use the Usage API and Cost API to monitor your OpenAI usage",
-      "description": "Cookbook to fetch and visualize Completions Usage and cost data via API.",
-      "path": "examples/completions_usage_api.ipynb",
+      "title": "Monitor project usage and costs with the Admin API",
+      "description": "Compare two days of completions usage and project costs, follow page cursors, and reconcile daily USD amounts with line items.",
+      "path": "examples/completions_usage_api.md",
       "slug": "completions-usage-api",
       "date": "2025-01-14",
       "archived": false,
@@ -1863,9 +1874,9 @@
       "primaryCategory": "Responses API",
       "difficulty": "Intermediate",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/completions_usage_api.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/completions_usage_api.md"
     }
   ]
 }
