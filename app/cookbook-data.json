@@ -1,7 +1,7 @@
 {
   "source": "openai/openai-cookbook registry.yaml",
   "sourceUrl": "https://raw.githubusercontent.com/openai/openai-cookbook/main/registry.yaml",
-  "generatedAt": "2026-12-24T12:34:01.396Z",
+  "generatedAt": "2026-12-26T11:44:59.512Z",
   "total": 67,
   "active": 67,
   "archived": 0,
@@ -1379,7 +1379,7 @@
     {
       "title": "Codex Prompting Guide",
       "description": "Prompt a coding agent to edit a React component, compare two tools in the Responses API, and verify the result without running generated code.",
-      "path": "examples/gpt-5/codex_prompting_guide.md",
+      "path": "examples/codex/codex_prompting_guide.md",
       "slug": "codex-prompting-guide",
       "date": "2026-02-25",
       "archived": false,
@@ -1402,7 +1402,7 @@
         "JavaScript",
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/gpt-5/codex_prompting_guide.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/codex_prompting_guide.md"
     },
     {
       "title": "Run a CSV analysis skill with hosted shell",
@@ -1542,7 +1542,7 @@
     {
       "title": "Prompt Personalities",
       "description": "Compare four styles of instructions on one Responses API question and check whether the facts stay consistent.",
-      "path": "examples/gpt-5/prompt_personalities.md",
+      "path": "examples/prompting/prompt_personalities.md",
       "slug": "prompt-personalities",
       "date": "2026-01-05",
       "archived": false,
@@ -1563,7 +1563,7 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/gpt-5/prompt_personalities.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/prompting/prompt_personalities.md"
     },
     {
       "title": "Modernizing your Codebase with Codex",
