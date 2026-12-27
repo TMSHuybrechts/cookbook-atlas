@@ -1,7 +1,7 @@
 {
   "source": "openai/openai-cookbook registry.yaml",
   "sourceUrl": "https://raw.githubusercontent.com/openai/openai-cookbook/main/registry.yaml",
-  "generatedAt": "2026-12-26T11:44:59.512Z",
+  "generatedAt": "2026-12-27T11:52:15.761Z",
   "total": 67,
   "active": 67,
   "archived": 0,
@@ -513,7 +513,7 @@
     {
       "title": "Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore",
       "description": "Build a private ChatGPT flight-assistant plugin with the OpenAI Agents SDK on Amazon Bedrock, connect it through Secure MCP Tunnel, and validate tracing and Promptfoo evaluations.",
-      "path": "examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/notebooks/chatgpt_agents_sdk_aws_agentcore_cookbook.ipynb",
+      "path": "examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/notebooks/chatgpt_agents_sdk_aws_agentcore_cookbook.md",
       "slug": "chatgpt-agents-sdk-amazon-bedrock-agentcore",
       "date": "2026-09-03",
       "archived": false,
@@ -541,9 +541,9 @@
       "primaryCategory": "Agents",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/notebooks/chatgpt_agents_sdk_aws_agentcore_cookbook.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/notebooks/chatgpt_agents_sdk_aws_agentcore_cookbook.md"
     },
     {
       "title": "Manage SharePoint site access with the ChatGPT Admin API",
@@ -632,7 +632,7 @@
     {
       "title": "Controlled Agentic Commerce with AgentCore Payments",
       "description": "Build a controlled agentic-commerce workflow with the OpenAI Agents SDK, x402, application-owned payment authority, deterministic validation, and an optional gated Amazon Bedrock AgentCore Payments testnet path.",
-      "path": "examples/partners/AWS/controlled_agentic_commerce_with_agentcore_payments/controlled_agentic_commerce.ipynb",
+      "path": "examples/partners/AWS/controlled_agentic_commerce_with_agentcore_payments/controlled_agentic_commerce.md",
       "slug": "controlled-agentic-commerce-agentcore-payments",
       "date": "2026-08-13",
       "archived": false,
@@ -654,14 +654,14 @@
       "primaryCategory": "Agents",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/controlled_agentic_commerce_with_agentcore_payments/controlled_agentic_commerce.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/controlled_agentic_commerce_with_agentcore_payments/controlled_agentic_commerce.md"
     },
     {
       "title": "Build a prior authorization review assistant with the OpenAI Agents SDK and Amazon Bedrock AgentCore",
       "description": "Build and deploy a prior authorization review assistant that retrieves public CMS policy documents with a Bedrock Managed Knowledge Base, maps submitted evidence to policy criteria with the OpenAI Agents SDK, validates citations and review routing in code, and runs on Amazon Bedrock AgentCore.",
-      "path": "examples/partners/AWS/policy_to_review_prior_authorization_agents_sdk_agentcore.ipynb",
+      "path": "examples/partners/AWS/policy_to_review_prior_authorization_agents_sdk_agentcore.md",
       "slug": "prior-authorization-review-agentcore",
       "date": "2026-08-10",
       "archived": false,
@@ -687,9 +687,9 @@
       "primaryCategory": "Agents",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/policy_to_review_prior_authorization_agents_sdk_agentcore.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/policy_to_review_prior_authorization_agents_sdk_agentcore.md"
     },
     {
       "title": "Review scanner findings with the OpenAI Agents SDK",
@@ -778,7 +778,7 @@
     {
       "title": "AML Analysis with the Agents SDK on Amazon Bedrock",
       "description": "Run a synthetic AML analysis with the OpenAI Agents SDK and GPT-5.6 Sol on Amazon Bedrock, verify structured claims against deterministic evidence, test failure cases, and enforce an application-owned human review gate.",
-      "path": "examples/partners/AWS/evidence_grounded_aml_agent_with_bedrock.ipynb",
+      "path": "examples/partners/AWS/evidence_grounded_aml_agent_with_bedrock.md",
       "slug": "evidence-grounded-aml-agent-amazon-bedrock",
       "date": "2026-07-23",
       "archived": false,
@@ -802,14 +802,14 @@
       "primaryCategory": "Agents",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/evidence_grounded_aml_agent_with_bedrock.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/evidence_grounded_aml_agent_with_bedrock.md"
     },
     {
       "title": "Enabling Long-Term Agent Memory with Oracle AI Agent Memory",
       "description": "Build a deep-research agent with the OpenAI Agents SDK, Oracle-backed session persistence, durable memory, and Tavily web search.",
-      "path": "examples/vector_databases/oracle_db/deep_research_openai_agents.ipynb",
+      "path": "examples/vector_databases/oracle_db/deep_research_openai_agents.md",
       "slug": "deep-research-openai-agents",
       "date": "2026-07-16",
       "archived": false,
@@ -829,9 +829,9 @@
       "primaryCategory": "Agents",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/vector_databases/oracle_db/deep_research_openai_agents.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/vector_databases/oracle_db/deep_research_openai_agents.md"
     },
     {
       "title": "Trace meeting notes back to the speaker",
@@ -865,7 +865,7 @@
     {
       "title": "Trigger a Workspace Agent from the API",
       "description": "Configure a Workspace Agent, add an API channel, and send a live trigger that writes to the agent's configured destination.",
-      "path": "examples/chatgpt/workspace_agents/workspace-agents-api-trigger.ipynb",
+      "path": "examples/chatgpt/workspace_agents/workspace-agents-api-trigger.md",
       "slug": "workspace-agents-api-trigger",
       "date": "2026-06-18",
       "archived": false,
@@ -887,9 +887,9 @@
       "primaryCategory": "Agents",
       "difficulty": "Intermediate",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/chatgpt/workspace_agents/workspace-agents-api-trigger.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/chatgpt/workspace_agents/workspace-agents-api-trigger.md"
     },
     {
       "title": "Rehearse a database change with the OpenAI Agents SDK",
@@ -955,7 +955,7 @@
     {
       "title": "Getting Started with OpenAI Models on Amazon Bedrock",
       "description": "Learn how to invoke an OpenAI-compatible Amazon Bedrock endpoint using the OpenAI Python SDK, along with equivalent cURL examples, and leverage Responses API capabilities available through Amazon Bedrock.",
-      "path": "examples/partners/AWS/openai_models_with_amazon_bedrock.ipynb",
+      "path": "examples/partners/AWS/openai_models_with_amazon_bedrock.md",
       "slug": "openai-models-with-amazon-bedrock",
       "date": "2026-05-31",
       "archived": false,
@@ -976,9 +976,10 @@
       "primaryCategory": "Fine-tuning",
       "difficulty": "Beginner",
       "languages": [
-        "Python"
+        "Python",
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/openai_models_with_amazon_bedrock.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/openai_models_with_amazon_bedrock.md"
     },
     {
       "title": "Find recurring handoff patterns in agent traces",
@@ -1295,7 +1296,7 @@
     {
       "title": "Computer Use Agents in Daytona Sandboxes",
       "description": "Build an Agents SDK agent that uses Computer Use on a Daytona sandbox desktop to fill a multi-section web form end to end.",
-      "path": "examples/agents_sdk/computer_use_with_daytona/computer_use_with_daytona.ipynb",
+      "path": "examples/agents_sdk/computer_use_with_daytona/computer_use_with_daytona.md",
       "slug": "computer-use-with-daytona",
       "date": "2026-04-19",
       "archived": false,
@@ -1314,9 +1315,9 @@
       "primaryCategory": "Agents",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/computer_use_with_daytona/computer_use_with_daytona.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/computer_use_with_daytona/computer_use_with_daytona.md"
     },
     {
       "title": "Migrate a Legacy Codebase with Sandbox Agents",
@@ -1490,7 +1491,7 @@
     {
       "title": "Build your own content fact checker with gpt-oss-120B, Cerebras, and Parallel",
       "description": "Cookbook to build a content fact checker with gpt-oss-120B on Cerebras using Parallel.",
-      "path": "articles/gpt-oss/build-your-own-fact-checker-cerebras.ipynb",
+      "path": "articles/gpt-oss/build-your-own-fact-checker-cerebras.md",
       "slug": "build-your-own-fact-checker-cerebras",
       "date": "2026-01-13",
       "archived": false,
@@ -1512,9 +1513,9 @@
       "primaryCategory": "RAG & Search",
       "difficulty": "Intermediate",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/build-your-own-fact-checker-cerebras.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/build-your-own-fact-checker-cerebras.md"
     },
     {
       "title": "Context engineering for personalization with a travel agent",
@@ -1690,7 +1691,7 @@
     {
       "title": "Fine-tuning with gpt-oss and Hugging Face Transformers",
       "description": "Open the official Cookbook guide for fine-tuning with gpt-oss and hugging face transformers.",
-      "path": "articles/gpt-oss/fine-tune-transfomers.ipynb",
+      "path": "articles/gpt-oss/fine-tune-transfomers.md",
       "slug": "fine-tune-transfomers",
       "date": "2025-08-05",
       "archived": false,
@@ -1711,9 +1712,9 @@
       "primaryCategory": "Fine-tuning",
       "difficulty": "Advanced",
       "languages": [
-        "Python"
+        "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/fine-tune-transfomers.ipynb"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/fine-tune-transfomers.md"
     },
     {
       "title": "How to handle the raw chain of thought in gpt-oss",
