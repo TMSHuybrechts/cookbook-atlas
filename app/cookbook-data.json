@@ -1,21 +1,79 @@
 {
   "source": "openai/openai-cookbook registry.yaml",
   "sourceUrl": "https://raw.githubusercontent.com/openai/openai-cookbook/main/registry.yaml",
-  "generatedAt": "2026-12-27T11:52:15.761Z",
-  "total": 67,
-  "active": 67,
+  "generatedAt": "2026-12-28T14:27:34.762Z",
+  "total": 69,
+  "active": 69,
   "archived": 0,
   "categoryCounts": {
-    "Agents": 37,
+    "Agents": 39,
     "Realtime": 3,
-    "RAG & Search": 6,
+    "RAG & Search": 7,
     "Vision & Images": 8,
     "Audio": 10,
-    "Evals": 23,
+    "Evals": 24,
     "Fine-tuning": 4,
-    "Responses API": 54
+    "Responses API": 56
   },
   "examples": [
+    {
+      "title": "Recover from timeouts and empty searches in an Agents SDK tool",
+      "description": "Retry a timed-out order search, drop only a carrier the app guessed, and decide when an empty result needs human review.",
+      "path": "examples/agents_sdk/tool_recovery/README.md",
+      "slug": "testing-agent-recovery-from-tool-failures",
+      "date": "2026-12-27",
+      "archived": false,
+      "authors": [
+        "saptob",
+        "aijinggao",
+        "the-OAI"
+      ],
+      "tags": [
+        "agents-sdk",
+        "functions"
+      ],
+      "categories": [
+        "Agents",
+        "RAG & Search",
+        "Responses API"
+      ],
+      "primaryCategory": "Agents",
+      "difficulty": "Intermediate",
+      "languages": [
+        "Guide"
+      ],
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/tool_recovery/README.md"
+    },
+    {
+      "title": "Turn agent feedback into regression tests for Codex",
+      "description": "Compare two prompts on the same five cases, check the answers and citations with Promptfoo, and give Codex a list of regressions to investigate.",
+      "path": "examples/agents_sdk/agent_prompt_comparison.md",
+      "slug": "agent-prompt-comparison",
+      "date": "2026-12-24",
+      "archived": false,
+      "authors": [
+        "jbeckwith-oai"
+      ],
+      "tags": [
+        "agents-sdk",
+        "agents",
+        "evals",
+        "promptfoo",
+        "tracing",
+        "codex"
+      ],
+      "categories": [
+        "Agents",
+        "Evals",
+        "Responses API"
+      ],
+      "primaryCategory": "Agents",
+      "difficulty": "Advanced",
+      "languages": [
+        "Guide"
+      ],
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/agent_prompt_comparison.md"
+    },
     {
       "title": "Give a support ticket a model-token budget",
       "description": "Run a Python example that drafts one reply, checks the estimated cost, and blocks a second draft that would exceed the ticket budget.",
@@ -70,7 +128,7 @@
     },
     {
       "title": "Replay an agent evaluation",
-      "description": "Inspect a saved Promptfoo report offline and distinguish a failed evaluation from an incomplete grade.",
+      "description": "Replay a saved Promptfoo report offline, then audit which agent edits a review rule advances or holds back.",
       "path": "examples/agents_sdk/agent_improvement/README.md",
       "slug": "replay-an-agent-evaluation",
       "date": "2026-12-18",
@@ -180,7 +238,7 @@
     },
     {
       "title": "Evaluating and tuning GPT-Live voices with Audio Understanding",
-      "description": "Use Python to replay recordings in Hindi, Spanish, and Arabic, inspect evaluation scores, and compare changes to GPT-Live voices and prompts.",
+      "description": "Listen to Hindi, Spanish, and Arabic recordings in your browser, then use Python to check saved scores and compare GPT-Live voices and prompts.",
       "path": "examples/audio/audio_understanding_voice_tuning.md",
       "slug": "audio-understanding-voice-tuning",
       "date": "2026-12-11",
@@ -455,7 +513,7 @@
     },
     {
       "title": "Build a data analyst with the Agents API",
-      "description": "Investigate warehouse questions with read-only SQL, business context, and saved analyst corrections.",
+      "description": "Build a TypeScript data analyst that uses read-only SQL, business context, and saved corrections to answer warehouse questions.",
       "path": "examples/agents_api/apps/data_analyst/README.md",
       "slug": "agents-api-data-analyst",
       "date": "2026-09-10",
@@ -474,6 +532,7 @@
       "primaryCategory": "Agents",
       "difficulty": "Intermediate",
       "languages": [
+        "JavaScript",
         "Guide"
       ],
       "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_api/apps/data_analyst/README.md"
@@ -1014,8 +1073,8 @@
       "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/macro_evals_for_agentic_systems/macro_evals_for_agentic_systems.md"
     },
     {
-      "title": "Turn agent feedback into regression tests for Codex",
-      "description": "Compare two prompts on the same five cases, check the answers and citations with Promptfoo, and give Codex a list of regressions to investigate.",
+      "title": "Build an Agent Improvement Loop with Traces, Evals, and Codex",
+      "description": "Turn agent traces and reviewer feedback into Promptfoo evaluations, use HALO to rank changes and hand the evidence to Codex.",
       "path": "examples/agents_sdk/agent_improvement_loop.md",
       "slug": "agent-improvement-loop",
       "date": "2026-05-12",
