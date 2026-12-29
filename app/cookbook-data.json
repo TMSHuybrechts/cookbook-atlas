@@ -1,9 +1,9 @@
 {
   "source": "openai/openai-cookbook registry.yaml",
   "sourceUrl": "https://raw.githubusercontent.com/openai/openai-cookbook/main/registry.yaml",
-  "generatedAt": "2026-12-28T14:27:34.762Z",
-  "total": 69,
-  "active": 69,
+  "generatedAt": "2026-12-29T13:38:16.910Z",
+  "total": 68,
+  "active": 68,
   "archived": 0,
   "categoryCounts": {
     "Agents": 39,
@@ -13,7 +13,7 @@
     "Audio": 10,
     "Evals": 24,
     "Fine-tuning": 4,
-    "Responses API": 56
+    "Responses API": 55
   },
   "examples": [
     {
@@ -47,7 +47,7 @@
     {
       "title": "Turn agent feedback into regression tests for Codex",
       "description": "Compare two prompts on the same five cases, check the answers and citations with Promptfoo, and give Codex a list of regressions to investigate.",
-      "path": "examples/agents_sdk/agent_prompt_comparison.md",
+      "path": "examples/agents_sdk/agent_improvement/guides/agent_prompt_comparison/README.md",
       "slug": "agent-prompt-comparison",
       "date": "2026-12-24",
       "archived": false,
@@ -72,37 +72,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/agent_prompt_comparison.md"
-    },
-    {
-      "title": "Give a support ticket a model-token budget",
-      "description": "Run a Python example that drafts one reply, checks the estimated cost, and blocks a second draft that would exceed the ticket budget.",
-      "path": "examples/responses/run_budget/README.md",
-      "slug": "responses-support-ticket-budget",
-      "date": "2026-12-24",
-      "archived": false,
-      "authors": [
-        "jbeckwith-oai"
-      ],
-      "tags": [
-        "responses",
-        "cost-management"
-      ],
-      "categories": [
-        "Responses API"
-      ],
-      "primaryCategory": "Responses API",
-      "difficulty": "Intermediate",
-      "languages": [
-        "Python",
-        "Guide"
-      ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/responses/run_budget/README.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/agent_improvement/guides/agent_prompt_comparison/README.md"
     },
     {
       "title": "Building Guardrails for GPT-Live Voice Agents",
       "description": "Compare prompting with input and output guardrails for a GPT-Live cooking assistant, including safety checks, audio buffering, and audio quality checks.",
-      "path": "examples/gpt_live_guardrails/gpt_live_guardrails.md",
+      "path": "examples/gpt_live_guardrails/README.md",
       "slug": "gpt-live-guardrails",
       "date": "2026-12-18",
       "archived": false,
@@ -124,7 +99,7 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/gpt_live_guardrails/gpt_live_guardrails.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/gpt_live_guardrails/README.md"
     },
     {
       "title": "Replay an agent evaluation",
@@ -180,7 +155,7 @@
     {
       "title": "Review speaker labels and timing with audio understanding",
       "description": "Replay unclear speech, compare voices, and check changes to speaker labels, timing, and words against an annotated meeting transcript.",
-      "path": "examples/audio/diarization/audio_understanding_diarization.md",
+      "path": "examples/audio/diarization/README.md",
       "slug": "audio-understanding-diarization",
       "date": "2026-12-11",
       "archived": false,
@@ -204,12 +179,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/diarization/audio_understanding_diarization.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/diarization/README.md"
     },
     {
       "title": "Guide on Evaluating & Tuning GPT-Live Conversations with Audio Understanding",
       "description": "Automate listening checks, use audio evidence to revise voice and session prompts, and compare recordings across languages and longer conversations.",
-      "path": "examples/audio/audio_understanding_voice_tuning_guide.md",
+      "path": "examples/audio/audio_understanding_voice_tuning/guides/conversation-evaluation/README.md",
       "slug": "audio_understanding_voice_tuning_guide",
       "date": "2026-12-11",
       "archived": false,
@@ -234,12 +209,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/audio_understanding_voice_tuning_guide.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/audio_understanding_voice_tuning/guides/conversation-evaluation/README.md"
     },
     {
       "title": "Evaluating and tuning GPT-Live voices with Audio Understanding",
       "description": "Listen to Hindi, Spanish, and Arabic recordings in your browser, then use Python to check saved scores and compare GPT-Live voices and prompts.",
-      "path": "examples/audio/audio_understanding_voice_tuning.md",
+      "path": "examples/audio/audio_understanding_voice_tuning/guides/voice-tuning/README.md",
       "slug": "audio-understanding-voice-tuning",
       "date": "2026-12-11",
       "archived": false,
@@ -265,12 +240,12 @@
         "Python",
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/audio_understanding_voice_tuning.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/audio_understanding_voice_tuning/guides/voice-tuning/README.md"
     },
     {
       "title": "Catch product and campaign mistakes with the Decisions API",
       "description": "Check nine product and campaign images against catalog records and route mismatches and unclear evidence for human review.",
-      "path": "examples/decisions/product_content_review/product_content_review.md",
+      "path": "examples/decisions/product_content_review/README.md",
       "slug": "decisions_product_content_review",
       "date": "2026-11-18",
       "archived": false,
@@ -289,12 +264,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/decisions/product_content_review/product_content_review.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/decisions/product_content_review/README.md"
     },
     {
       "title": "Build a voice agent that follows an SOP",
       "description": "Turn a written SOP into prompts, tools, and application checks that keep a voice agent on the right procedure when a caller changes their request or corrects an answer.",
-      "path": "articles/sop_to_voice_agent_builder.md",
+      "path": "examples/audio/sop_voice_workflows/README.md",
       "slug": "sop-to-voice-agent-builder",
       "date": "2026-11-03",
       "archived": false,
@@ -319,7 +294,7 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/sop_to_voice_agent_builder.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/sop_voice_workflows/README.md"
     },
     {
       "title": "Run OpenAI agents on a Databricks Sandbox",
@@ -378,7 +353,7 @@
     {
       "title": "Evaluate one plugin across model harnesses",
       "description": "Compare how a resolver, a standalone model loop and a Codex plugin handle five questions. Learn to detect incorrect fetches and test MCP server instructions.",
-      "path": "examples/partners/harness_aware_plugin_evals/harness_aware_plugin_evals.md",
+      "path": "examples/partners/harness_aware_plugin_evals/README.md",
       "slug": "harness-aware-plugin-evals",
       "date": "2026-09-23",
       "archived": false,
@@ -404,7 +379,7 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/harness_aware_plugin_evals/harness_aware_plugin_evals.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/harness_aware_plugin_evals/README.md"
     },
     {
       "title": "Release ChatGPT usage budgets hourly, daily, or weekly",
@@ -435,7 +410,7 @@
     {
       "title": "Measure cost and quality on the same support tickets",
       "description": "Measure how smaller tool results and model routing affect usage, latency, and the quality of ten support replies.",
-      "path": "examples/agent_optimization/optimizing_agents_for_cost_and_quality.md",
+      "path": "examples/agent_optimization/README.md",
       "slug": "optimizing_agents_for_cost_and_quality",
       "date": "2026-09-14",
       "archived": false,
@@ -457,7 +432,7 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agent_optimization/optimizing_agents_for_cost_and_quality.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agent_optimization/README.md"
     },
     {
       "title": "Build an SRE agent for incident response",
@@ -540,7 +515,7 @@
     {
       "title": "GPT-Live evaluation guide",
       "description": "Evaluate full-duplex voice agents with controlled requests, recorded audio, and simulated conversations, measuring interaction quality and verified task outcomes.",
-      "path": "examples/audio/voice_agent_evaluation.md",
+      "path": "examples/audio/duplex_voice_agent_evaluation/README.md",
       "slug": "voice-agent-evaluation",
       "date": "2026-09-10",
       "archived": false,
@@ -567,12 +542,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/voice_agent_evaluation.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/duplex_voice_agent_evaluation/README.md"
     },
     {
       "title": "Build a ChatGPT plugin with the OpenAI Agents SDK and Amazon Bedrock AgentCore",
       "description": "Build a private ChatGPT flight-assistant plugin with the OpenAI Agents SDK on Amazon Bedrock, connect it through Secure MCP Tunnel, and validate tracing and Promptfoo evaluations.",
-      "path": "examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/notebooks/chatgpt_agents_sdk_aws_agentcore_cookbook.md",
+      "path": "examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/README.md",
       "slug": "chatgpt-agents-sdk-amazon-bedrock-agentcore",
       "date": "2026-09-03",
       "archived": false,
@@ -602,12 +577,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/notebooks/chatgpt_agents_sdk_aws_agentcore_cookbook.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/chatgpt_agents_sdk_aws_agentcore_cookbook/README.md"
     },
     {
       "title": "Manage SharePoint site access with the ChatGPT Admin API",
       "description": "Resolve SharePoint URLs into site-collection identifiers and safely manage a ChatGPT workspace allowlist with the Admin API.",
-      "path": "examples/chatgpt/sharepoint_site_access/sharepoint_site_access.md",
+      "path": "examples/chatgpt/sharepoint_site_access/README.md",
       "slug": "manage-sharepoint-site-access-chatgpt-admin-api",
       "date": "2026-08-27",
       "archived": false,
@@ -630,12 +605,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/chatgpt/sharepoint_site_access/sharepoint_site_access.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/chatgpt/sharepoint_site_access/README.md"
     },
     {
       "title": "Generate and check transparent PNG assets",
       "description": "Generate transparent PNGs with GPT-Image-2.6 Flare and check the same assets on light and dark backgrounds before using them in campaigns, slides, templates and merchandise.",
-      "path": "examples/multimodal/transparent-image-assets-for-campaigns-and-presentations.md",
+      "path": "examples/multimodal/transparent_assets/README.md",
       "slug": "transparent-image-assets-for-campaigns-and-presentations",
       "date": "2026-08-20",
       "archived": false,
@@ -660,17 +635,18 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/transparent-image-assets-for-campaigns-and-presentations.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/transparent_assets/README.md"
     },
     {
       "title": "Build a per-run spending controller with the Responses API",
-      "description": "Enforce an application-owned model-token budget for each Responses API run using token counts, maximum-cost estimates, usage tracking, and safe error handling.",
-      "path": "articles/per_run_spending_controller_responses_api.md",
+      "description": "Set a token spending limit per ticket. Run the Python example offline to see how reserving funds before each request changes which drafts the agent can afford.",
+      "path": "examples/responses/run_budget/README.md",
       "slug": "per-run-spending-controller-responses-api",
       "date": "2026-08-17",
       "archived": false,
       "authors": [
-        "alexey-openai"
+        "alexey-openai",
+        "jbeckwith-oai"
       ],
       "tags": [
         "responses",
@@ -684,14 +660,15 @@
       "primaryCategory": "Agents",
       "difficulty": "Intermediate",
       "languages": [
+        "Python",
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/per_run_spending_controller_responses_api.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/responses/run_budget/README.md"
     },
     {
       "title": "Controlled Agentic Commerce with AgentCore Payments",
       "description": "Build a controlled agentic-commerce workflow with the OpenAI Agents SDK, x402, application-owned payment authority, deterministic validation, and an optional gated Amazon Bedrock AgentCore Payments testnet path.",
-      "path": "examples/partners/AWS/controlled_agentic_commerce_with_agentcore_payments/controlled_agentic_commerce.md",
+      "path": "examples/partners/AWS/controlled_agentic_commerce_with_agentcore_payments/README.md",
       "slug": "controlled-agentic-commerce-agentcore-payments",
       "date": "2026-08-13",
       "archived": false,
@@ -715,12 +692,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/controlled_agentic_commerce_with_agentcore_payments/controlled_agentic_commerce.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/controlled_agentic_commerce_with_agentcore_payments/README.md"
     },
     {
       "title": "Build a prior authorization review assistant with the OpenAI Agents SDK and Amazon Bedrock AgentCore",
       "description": "Build and deploy a prior authorization review assistant that retrieves public CMS policy documents with a Bedrock Managed Knowledge Base, maps submitted evidence to policy criteria with the OpenAI Agents SDK, validates citations and review routing in code, and runs on Amazon Bedrock AgentCore.",
-      "path": "examples/partners/AWS/policy_to_review_prior_authorization_agents_sdk_agentcore.md",
+      "path": "examples/partners/AWS/policy_to_review_prior_authorization_agents_sdk_agentcore/README.md",
       "slug": "prior-authorization-review-agentcore",
       "date": "2026-08-10",
       "archived": false,
@@ -748,12 +725,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/policy_to_review_prior_authorization_agents_sdk_agentcore.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/policy_to_review_prior_authorization_agents_sdk_agentcore/README.md"
     },
     {
       "title": "Review scanner findings with the OpenAI Agents SDK",
       "description": "Group Bandit and Ruff alerts by Python call, compare two agent readings, and prepare a Codex prompt for human review.",
-      "path": "examples/agents_sdk/security_scanners_with_agents_sdk.md",
+      "path": "examples/agents_sdk/security_scanners/README.md",
       "slug": "evidence-grounded-security-review-swarm",
       "date": "2026-08-05",
       "archived": false,
@@ -774,12 +751,12 @@
         "Python",
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/security_scanners_with_agents_sdk.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/security_scanners/README.md"
     },
     {
       "title": "Iterating Development Workflows with Codex",
       "description": "Use Codex to correct a proposed project plan, check the file list with Python, and turn repeated mistakes into regression tests.",
-      "path": "examples/codex/iterating-development-workflows-with-codex.md",
+      "path": "examples/codex/workflow_review/README.md",
       "slug": "iterating-development-workflows-with-codex",
       "date": "2026-08-03",
       "archived": false,
@@ -802,12 +779,12 @@
         "Python",
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/iterating-development-workflows-with-codex.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/workflow_review/README.md"
     },
     {
       "title": "Migrate from Whisper to GPT-Transcribe and GPT-Live-Transcribe",
       "description": "Compare file uploads, streamed results, live captions and committed turns on the same recording using the OpenAI Python SDK.",
-      "path": "examples/migrating_from_whisper_to_gpt_transcribe.md",
+      "path": "examples/audio/transcription_migration/README.md",
       "slug": "migrating-from-whisper-to-gpt-transcribe",
       "date": "2026-07-28",
       "archived": false,
@@ -832,12 +809,12 @@
         "Python",
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/migrating_from_whisper_to_gpt_transcribe.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/transcription_migration/README.md"
     },
     {
       "title": "AML Analysis with the Agents SDK on Amazon Bedrock",
       "description": "Run a synthetic AML analysis with the OpenAI Agents SDK and GPT-5.6 Sol on Amazon Bedrock, verify structured claims against deterministic evidence, test failure cases, and enforce an application-owned human review gate.",
-      "path": "examples/partners/AWS/evidence_grounded_aml_agent_with_bedrock.md",
+      "path": "examples/partners/AWS/evidence_grounded_aml_agent_with_bedrock/README.md",
       "slug": "evidence-grounded-aml-agent-amazon-bedrock",
       "date": "2026-07-23",
       "archived": false,
@@ -863,12 +840,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/evidence_grounded_aml_agent_with_bedrock.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/evidence_grounded_aml_agent_with_bedrock/README.md"
     },
     {
       "title": "Enabling Long-Term Agent Memory with Oracle AI Agent Memory",
       "description": "Build a deep-research agent with the OpenAI Agents SDK, Oracle-backed session persistence, durable memory, and Tavily web search.",
-      "path": "examples/vector_databases/oracle_db/deep_research_openai_agents.md",
+      "path": "examples/vector_databases/oracle_db/deep_research_openai_agents/README.md",
       "slug": "deep-research-openai-agents",
       "date": "2026-07-16",
       "archived": false,
@@ -890,12 +867,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/vector_databases/oracle_db/deep_research_openai_agents.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/vector_databases/oracle_db/deep_research_openai_agents/README.md"
     },
     {
       "title": "Trace meeting notes back to the speaker",
       "description": "Build a meeting brief from a saved transcript and check each note against the speaker, timestamp, and words from the recording.",
-      "path": "examples/audio/speaker_aware_meeting_intelligence/speaker_aware_meeting_intelligence.md",
+      "path": "examples/audio/speaker_aware_meeting_intelligence/README.md",
       "slug": "speaker-aware-meeting-intelligence",
       "date": "2026-06-18",
       "archived": false,
@@ -919,12 +896,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/speaker_aware_meeting_intelligence/speaker_aware_meeting_intelligence.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/audio/speaker_aware_meeting_intelligence/README.md"
     },
     {
       "title": "Trigger a Workspace Agent from the API",
       "description": "Configure a Workspace Agent, add an API channel, and send a live trigger that writes to the agent's configured destination.",
-      "path": "examples/chatgpt/workspace_agents/workspace-agents-api-trigger.md",
+      "path": "examples/chatgpt/workspace_agents/README.md",
       "slug": "workspace-agents-api-trigger",
       "date": "2026-06-18",
       "archived": false,
@@ -948,12 +925,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/chatgpt/workspace_agents/workspace-agents-api-trigger.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/chatgpt/workspace_agents/README.md"
     },
     {
       "title": "Rehearse a database change with the OpenAI Agents SDK",
       "description": "Use typed agent outputs and a retrieved specification to select a reviewed PostgreSQL script, test a backfill, and verify rollback.",
-      "path": "examples/partners/schemaflow_design_guide/schemaflow_cookbook.md",
+      "path": "examples/partners/schemaflow_design_guide/README.md",
       "slug": "schemaflow-design-guide",
       "date": "2026-06-05",
       "archived": false,
@@ -984,12 +961,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/schemaflow_design_guide/schemaflow_cookbook.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/schemaflow_design_guide/README.md"
     },
     {
       "title": "Verify an OpenAI Evals migration to Promptfoo",
       "description": "Replay saved answers in Promptfoo, check for missing cases, and compare a fresh run with the original grades.",
-      "path": "examples/evaluation/moving-from-openai-evals-to-promptfoo.md",
+      "path": "examples/evaluation/promptfoo_migration/README.md",
       "slug": "moving-from-openai-evals-to-promptfoo",
       "date": "2026-06-03",
       "archived": false,
@@ -1009,12 +986,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/evaluation/moving-from-openai-evals-to-promptfoo.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/evaluation/promptfoo_migration/README.md"
     },
     {
       "title": "Getting Started with OpenAI Models on Amazon Bedrock",
       "description": "Learn how to invoke an OpenAI-compatible Amazon Bedrock endpoint using the OpenAI Python SDK, along with equivalent cURL examples, and leverage Responses API capabilities available through Amazon Bedrock.",
-      "path": "examples/partners/AWS/openai_models_with_amazon_bedrock.md",
+      "path": "examples/partners/AWS/openai_models_with_amazon_bedrock/README.md",
       "slug": "openai-models-with-amazon-bedrock",
       "date": "2026-05-31",
       "archived": false,
@@ -1038,12 +1015,12 @@
         "Python",
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/openai_models_with_amazon_bedrock.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/AWS/openai_models_with_amazon_bedrock/README.md"
     },
     {
       "title": "Find recurring handoff patterns in agent traces",
       "description": "Cluster handoffs from synthetic agent traces, rank groups by the number of failing orders, and compare a failure with a passing control.",
-      "path": "examples/partners/macro_evals_for_agentic_systems/macro_evals_for_agentic_systems.md",
+      "path": "examples/partners/macro_evals_for_agentic_systems/README.md",
       "slug": "macro-evals-for-agentic-systems",
       "date": "2026-05-19",
       "archived": false,
@@ -1070,12 +1047,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/macro_evals_for_agentic_systems/macro_evals_for_agentic_systems.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/macro_evals_for_agentic_systems/README.md"
     },
     {
       "title": "Build an Agent Improvement Loop with Traces, Evals, and Codex",
       "description": "Turn agent traces and reviewer feedback into Promptfoo evaluations, use HALO to rank changes and hand the evidence to Codex.",
-      "path": "examples/agents_sdk/agent_improvement_loop.md",
+      "path": "examples/agents_sdk/agent_improvement/guides/agent_improvement_loop/README.md",
       "slug": "agent-improvement-loop",
       "date": "2026-05-12",
       "archived": false,
@@ -1100,12 +1077,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/agent_improvement_loop.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/agent_improvement/guides/agent_improvement_loop/README.md"
     },
     {
       "title": "Evaluate a floor plan with vision and Structured Outputs",
       "description": "Read a floor plan, propose two desk placements, and check room dimensions, doorway clearance, and overlap.",
-      "path": "examples/multimodal/grounded_spatial_reasoning_layouts.md",
+      "path": "examples/multimodal/floorplan/README.md",
       "slug": "grounded-spatial-reasoning-layouts",
       "date": "2026-05-11",
       "archived": false,
@@ -1130,12 +1107,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/grounded_spatial_reasoning_layouts.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/floorplan/README.md"
     },
     {
       "title": "Build iterative repair loops with Codex",
       "description": "Use Codex to select reviewed fixes for three stale Python examples, check the results locally, and retry only the examples that still fail.",
-      "path": "examples/codex/Build_iterative_repair_loops_with_Codex.md",
+      "path": "examples/codex/iterative_repair/README.md",
       "slug": "build-iterative-repair-loops-with-codex",
       "date": "2026-05-11",
       "archived": false,
@@ -1157,12 +1134,12 @@
         "Python",
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/Build_iterative_repair_loops_with_Codex.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/iterative_repair/README.md"
     },
     {
       "title": "Using Goals in Codex",
       "description": "Set a measurable goal in Codex, verify a latency benchmark with Python, and use the results to steer the next turn.",
-      "path": "examples/codex/using_goals_in_codex.md",
+      "path": "examples/codex/goals/README.md",
       "slug": "using-goals-in-codex",
       "date": "2026-05-09",
       "archived": false,
@@ -1186,7 +1163,7 @@
         "Python",
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/using_goals_in_codex.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/goals/README.md"
     },
     {
       "title": "Migrate from the Claude Agent SDK to the OpenAI Agents SDK",
@@ -1218,7 +1195,7 @@
     {
       "title": "Build Live Translation Apps with gpt-realtime-translate",
       "description": "Cookbook for building browser, phone, and video-call translation experiences with Realtime Translation.",
-      "path": "examples/voice_solutions/realtime_translation_guide.mdx",
+      "path": "examples/voice_solutions/realtime_translation_guide/README.md",
       "slug": "realtime-translation-guide",
       "date": "2026-05-07",
       "archived": false,
@@ -1244,7 +1221,7 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/voice_solutions/realtime_translation_guide.mdx"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/voice_solutions/realtime_translation_guide/README.md"
     },
     {
       "title": "Agents SDK Deployment Manager",
@@ -1276,7 +1253,7 @@
     {
       "title": "Use memory and compaction to review evidence across agent runs",
       "description": "Use a saved preference and an Agents SDK compaction checkpoint to draft a memo with verifiable citations across three batches of synthetic evidence.",
-      "path": "examples/agents_sdk/building_reliable_agents_memory_compaction.md",
+      "path": "examples/agents_sdk/evidence_review/README.md",
       "slug": "building-reliable-agents-memory-compaction",
       "date": "2026-05-01",
       "archived": false,
@@ -1298,12 +1275,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/building_reliable_agents_memory_compaction.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/evidence_review/README.md"
     },
     {
       "title": "ChatGPT Enterprise Prompting Guide",
       "description": "Cookbook for writing better prompts for everyday work in ChatGPT Enterprise.",
-      "path": "examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide.md",
+      "path": "examples/chatgpt/chatgpt_prompt_guide/README.md",
       "slug": "chatgpt_prompt_engineering",
       "date": "2026-04-27",
       "archived": false,
@@ -1322,12 +1299,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/chatgpt/chatgpt_prompt_guide/chatgpt_prompt_guide.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/chatgpt/chatgpt_prompt_guide/README.md"
     },
     {
       "title": "Building workspace agents in ChatGPT to complete repeatable, end-to-end work",
       "description": "Build, test, schedule, and share a ChatGPT workspace agent that prepares sales meeting briefs with calendar, SharePoint, and web search context.",
-      "path": "articles/chatgpt-agents-sales-meeting-prep.md",
+      "path": "articles/chatgpt-agents-sales-meeting-prep/README.md",
       "slug": "chatgpt-agents-sales-meeting-prep",
       "date": "2026-04-22",
       "archived": false,
@@ -1350,12 +1327,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/chatgpt-agents-sales-meeting-prep.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/chatgpt-agents-sales-meeting-prep/README.md"
     },
     {
       "title": "Computer Use Agents in Daytona Sandboxes",
       "description": "Build an Agents SDK agent that uses Computer Use on a Daytona sandbox desktop to fill a multi-section web form end to end.",
-      "path": "examples/agents_sdk/computer_use_with_daytona/computer_use_with_daytona.md",
+      "path": "examples/agents_sdk/computer_use_with_daytona/README.md",
       "slug": "computer-use-with-daytona",
       "date": "2026-04-19",
       "archived": false,
@@ -1376,12 +1353,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/computer_use_with_daytona/computer_use_with_daytona.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/computer_use_with_daytona/README.md"
     },
     {
       "title": "Migrate a Legacy Codebase with Sandbox Agents",
       "description": "Migrate two Python services to the Responses API with the Agents SDK. Review the patches and check the reported test results.",
-      "path": "examples/agents_sdk/sandboxed-code-migration/sandboxed_code_migration_agent.md",
+      "path": "examples/agents_sdk/sandboxed-code-migration/README.md",
       "slug": "sandboxed-code-migration-agent",
       "date": "2026-04-07",
       "archived": false,
@@ -1406,12 +1383,12 @@
         "Python",
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/sandboxed-code-migration/sandboxed_code_migration_agent.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/sandboxed-code-migration/README.md"
     },
     {
       "title": "Read documents and check visual evidence with the Responses API",
       "description": "Extract handwritten fields, read a chart, and verify a small region with a second image request.",
-      "path": "examples/multimodal/document_and_multimodal_understanding_tips.md",
+      "path": "examples/multimodal/document_understanding/README.md",
       "slug": "vision-understanding",
       "date": "2026-03-06",
       "archived": false,
@@ -1434,12 +1411,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/document_and_multimodal_understanding_tips.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/document_understanding/README.md"
     },
     {
       "title": "Codex Prompting Guide",
       "description": "Prompt a coding agent to edit a React component, compare two tools in the Responses API, and verify the result without running generated code.",
-      "path": "examples/codex/codex_prompting_guide.md",
+      "path": "examples/codex/prompting/README.md",
       "slug": "codex-prompting-guide",
       "date": "2026-02-25",
       "archived": false,
@@ -1462,12 +1439,12 @@
         "JavaScript",
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/codex_prompting_guide.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/prompting/README.md"
     },
     {
       "title": "Run a CSV analysis skill with hosted shell",
       "description": "Package a Python script as a skill, mount a specific version, and check a CSV report and histogram.",
-      "path": "examples/skills_in_api.md",
+      "path": "examples/csv_insights_skill/README.md",
       "slug": "skills-in-api",
       "date": "2026-02-10",
       "archived": false,
@@ -1487,12 +1464,12 @@
         "Python",
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/skills_in_api.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/csv_insights_skill/README.md"
     },
     {
       "title": "Image Evals for Image Generation and Editing Use Cases",
       "description": "Grade generated images and edits with four Python examples that check layout, text and preservation of reference details.",
-      "path": "examples/multimodal/image_evals.md",
+      "path": "examples/evals/imagegen_evals/README.md",
       "slug": "image-evals",
       "date": "2026-01-29",
       "archived": false,
@@ -1515,12 +1492,12 @@
         "Python",
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/image_evals.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/evals/imagegen_evals/README.md"
     },
     {
       "title": "Realtime Eval Guide",
       "description": "Open the official Cookbook guide for realtime eval guide.",
-      "path": "examples/Realtime_eval_guide.md",
+      "path": "examples/evals/realtime_evals/README.md",
       "slug": "realtime-eval-guide",
       "date": "2026-01-25",
       "archived": false,
@@ -1545,12 +1522,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/Realtime_eval_guide.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/evals/realtime_evals/README.md"
     },
     {
       "title": "Build your own content fact checker with gpt-oss-120B, Cerebras, and Parallel",
       "description": "Cookbook to build a content fact checker with gpt-oss-120B on Cerebras using Parallel.",
-      "path": "articles/gpt-oss/build-your-own-fact-checker-cerebras.md",
+      "path": "examples/gpt-oss/fact_checker/README.md",
       "slug": "build-your-own-fact-checker-cerebras",
       "date": "2026-01-13",
       "archived": false,
@@ -1574,12 +1551,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/build-your-own-fact-checker-cerebras.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/gpt-oss/fact_checker/README.md"
     },
     {
       "title": "Context engineering for personalization with a travel agent",
       "description": "Use the Agents SDK to remember confirmed preferences across trips in one process, override them for one trip and clear the profile.",
-      "path": "examples/agents_sdk/context_personalization.md",
+      "path": "examples/agents_sdk/context_personalization/README.md",
       "slug": "context-personalization",
       "date": "2026-01-05",
       "archived": false,
@@ -1597,12 +1574,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/context_personalization.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/context_personalization/README.md"
     },
     {
       "title": "Prompt Personalities",
       "description": "Compare four styles of instructions on one Responses API question and check whether the facts stay consistent.",
-      "path": "examples/prompting/prompt_personalities.md",
+      "path": "examples/prompting/personalities/README.md",
       "slug": "prompt-personalities",
       "date": "2026-01-05",
       "archived": false,
@@ -1623,12 +1600,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/prompting/prompt_personalities.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/prompting/personalities/README.md"
     },
     {
       "title": "Modernizing your Codebase with Codex",
       "description": "Find a rounding error with Codex, compare a new reporting job with a fixed reference, and plan a COBOL migration around parity tests.",
-      "path": "examples/codex/code_modernization.md",
+      "path": "examples/codex/reporting_parity/README.md",
       "slug": "code-modernization",
       "date": "2025-11-19",
       "archived": false,
@@ -1646,12 +1623,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/code_modernization.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/reporting_parity/README.md"
     },
     {
       "title": "User guide for gpt-oss-safeguard",
       "description": "Open the official Cookbook guide for user guide for gpt-oss-safeguard.",
-      "path": "articles/gpt-oss-safeguard-guide.md",
+      "path": "articles/gpt-oss-safeguard-guide/README.md",
       "slug": "gpt-oss-safeguard-guide",
       "date": "2025-10-29",
       "archived": false,
@@ -1672,12 +1649,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss-safeguard-guide.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss-safeguard-guide/README.md"
     },
     {
       "title": "Context Engineering - Short-Term Memory Management with Sessions",
       "description": "Compare trimming and summarizing the same conversation with the Agents SDK and an in-memory SQLite session.",
-      "path": "examples/agents_sdk/session_memory.md",
+      "path": "examples/agents_sdk/session_memory/README.md",
       "slug": "session-memory",
       "date": "2025-09-09",
       "archived": false,
@@ -1695,12 +1672,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/session_memory.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/agents_sdk/session_memory/README.md"
     },
     {
       "title": "Automating Code Quality and Security Fixes with Codex CLI on GitLab",
       "description": "Open the official Cookbook guide for automating code quality and security fixes with codex cli on gitlab.",
-      "path": "examples/codex/secure_quality_gitlab.md",
+      "path": "examples/codex/secure_quality_gitlab/README.md",
       "slug": "secure-quality-gitlab",
       "date": "2025-08-29",
       "archived": false,
@@ -1720,12 +1697,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/secure_quality_gitlab.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/codex/secure_quality_gitlab/README.md"
     },
     {
       "title": "Verifying gpt-oss implementations",
       "description": "Open the official Cookbook guide for verifying gpt-oss implementations.",
-      "path": "articles/gpt-oss/verifying-implementations.md",
+      "path": "articles/gpt-oss/verifying-implementations/README.md",
       "slug": "verifying-implementations",
       "date": "2025-08-11",
       "archived": false,
@@ -1745,12 +1722,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/verifying-implementations.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/verifying-implementations/README.md"
     },
     {
       "title": "Fine-tuning with gpt-oss and Hugging Face Transformers",
       "description": "Open the official Cookbook guide for fine-tuning with gpt-oss and hugging face transformers.",
-      "path": "articles/gpt-oss/fine-tune-transfomers.md",
+      "path": "examples/gpt-oss/fine_tuning/README.md",
       "slug": "fine-tune-transfomers",
       "date": "2025-08-05",
       "archived": false,
@@ -1773,12 +1750,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/fine-tune-transfomers.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/gpt-oss/fine_tuning/README.md"
     },
     {
       "title": "How to handle the raw chain of thought in gpt-oss",
       "description": "Open the official Cookbook guide for how to handle the raw chain of thought in gpt-oss.",
-      "path": "articles/gpt-oss/handle-raw-cot.md",
+      "path": "articles/gpt-oss/handle-raw-cot/README.md",
       "slug": "handle-raw-cot",
       "date": "2025-08-05",
       "archived": false,
@@ -1800,12 +1777,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/handle-raw-cot.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/handle-raw-cot/README.md"
     },
     {
       "title": "How to run gpt-oss with Transformers",
       "description": "Open the official Cookbook guide for how to run gpt-oss with transformers.",
-      "path": "articles/gpt-oss/run-transformers.md",
+      "path": "articles/gpt-oss/run-transformers/README.md",
       "slug": "run-transformers",
       "date": "2025-08-05",
       "archived": false,
@@ -1825,12 +1802,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-transformers/README.md"
     },
     {
       "title": "How to run gpt-oss locally with Ollama",
       "description": "Open the official Cookbook guide for how to run gpt-oss locally with ollama.",
-      "path": "articles/gpt-oss/run-locally-ollama.md",
+      "path": "articles/gpt-oss/run-locally-ollama/README.md",
       "slug": "run-locally-ollama",
       "date": "2025-08-05",
       "archived": false,
@@ -1850,12 +1827,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-locally-ollama.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/gpt-oss/run-locally-ollama/README.md"
     },
     {
       "title": "OpenAI Harmony Response Format",
       "description": "Open the official Cookbook guide for openai harmony response format.",
-      "path": "articles/openai-harmony.md",
+      "path": "examples/harmony_response_format/README.md",
       "slug": "openai-harmony",
       "date": "2025-08-05",
       "archived": false,
@@ -1878,12 +1855,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/articles/openai-harmony.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/harmony_response_format/README.md"
     },
     {
       "title": "Answer questions with a time-aware knowledge graph",
       "description": "Build a small graph from earnings call excerpts, follow two relationships and verify which reports were available on each date.",
-      "path": "examples/partners/temporal_agents_with_knowledge_graphs/temporal_agents.md",
+      "path": "examples/partners/temporal_agents_with_knowledge_graphs/README.md",
       "slug": "temporal-agents",
       "date": "2025-07-22",
       "archived": false,
@@ -1911,12 +1888,12 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/temporal_agents_with_knowledge_graphs/temporal_agents.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/partners/temporal_agents_with_knowledge_graphs/README.md"
     },
     {
       "title": "Monitor project usage and costs with the Admin API",
       "description": "Compare two days of completions usage and project costs, follow page cursors, and reconcile daily USD amounts with line items.",
-      "path": "examples/completions_usage_api.md",
+      "path": "examples/completions_usage_api/README.md",
       "slug": "completions-usage-api",
       "date": "2025-01-14",
       "archived": false,
@@ -1936,7 +1913,7 @@
       "languages": [
         "Guide"
       ],
-      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/completions_usage_api.md"
+      "sourceUrl": "https://github.com/openai/openai-cookbook/blob/main/examples/completions_usage_api/README.md"
     }
   ]
 }
